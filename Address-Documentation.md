@@ -7,4 +7,4 @@ Example of a SYSTEM address:
 `9999-XXXX-XXXX-XXXX`
 
 Example of an enterprise address:
-`1234-XXX-XXXX-XXXX`
+`1234-XXXX-XXXX-XXXX`
