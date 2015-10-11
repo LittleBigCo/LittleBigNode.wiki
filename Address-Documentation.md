@@ -6,5 +6,5 @@ Example of a basic single user address:
 Example of a SYSTEM address:
 `9999-XXXX-XXXX-XXXX`
 
-Example of an enterprise address:
+Example of an enterprise address (Currently *UNIMPLEMENTED*):
 `1234-XXXX-XXXX-XXXX`
