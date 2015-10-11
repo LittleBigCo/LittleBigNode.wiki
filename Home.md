@@ -1,4 +1,4 @@
-*RELEASE STATUS*: Soft Launch
+**RELEASE STATUS**: Soft Launch
 
 NOTE: CURRENT API LINK IS http://lbc.my1337.xyz/api/
 
