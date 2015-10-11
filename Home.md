@@ -2,7 +2,7 @@
 
 NOTE: CURRENT API LINK IS http://lbc.my1337.xyz/api/
 
-[Current Node](http://lbc.my1337.xyz)
+[Current Faucet/Node](http://lbc.my1337.xyz)
 
 [Address Documentation](https://github.com/LittleBigCo/LittleBigNode/wiki/Address-Documentation)
 
