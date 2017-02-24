@@ -1,6 +1,6 @@
-**RELEASE STATUS**: Soft Launch
+**RELEASE STATUS**: Dead
 
-*NOTE*: CURRENT API LINK IS http://lbc.my1337.xyz/api/
+*NOTE*: THIS PROJECT IS DEAD
 
 **TODO**:
 - Enterprise API
